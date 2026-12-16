@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holy Library · Acesso do leitor</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="cartao login">
+    <p class="etiqueta">Holy Library · Biblioteca</p>
+    <h1>Acesso do leitor</h1>
+    <p>Consulte seus empréstimos e devoluções pendentes.</p>
+    <form id="formulario" action="/login" method="POST">
+      <label for="codigo">Código do leitor</label>
+      <input id="codigo" name="codigo" autocomplete="username" required>
+      <label for="senha">Senha</label>
+      <input id="senha" name="senha" type="password" autocomplete="current-password" required>
+      <button type="submit">Acessar portal</button>
+    </form>
+    <p id="mensagem" role="status"></p>
+  </main>
+</body>
+</html>

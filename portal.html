@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus empréstimos</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">Holy Library · Portal do leitor</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>Código do leitor {{CODIGO}} · Posição em {{HOJE}}</p>
+    <section class="resumo">
+      <div class="indicador">Empréstimos<strong>{{TOTAL}}</strong></div>
+      <div class="indicador">Devoluções pendentes<strong>{{PENDENTES}}</strong></div>
+      <div class="indicador {{CLASSE_ATRASADOS}}">Em atraso<strong>{{ATRASADOS}}</strong></div>
+    </section>
+    <h2>Meus empréstimos</h2>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Livro</th><th>Autor</th><th>Retirada</th><th>Prazo</th><th>Situação</th></tr></thead>
+        <tbody>{{EMPRESTIMOS}}</tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Sair</a>
+  </main>
+</body>
+</html>
