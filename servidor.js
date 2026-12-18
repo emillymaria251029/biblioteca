@@ -167,5 +167,5 @@ const servidor = http.createServer(function (requisicao, resposta) {
     resposta.end("Página não encontrada");
 });
 
-servidor.listen(3000, "127.0.0.1");
+servidor.listen(3000, "0.0.0.0");
 console.log("Servidor iniciado em http://localhost:3000");
